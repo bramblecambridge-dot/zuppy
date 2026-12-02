@@ -1,0 +1,87 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  --ds-cream: #F8F7F3;
+  --ds-charcoal: #2F2B3A;
+  --ds-lavender: #A8A3B8;
+  --ds-purple: #6B5B95;
+  --ds-blue: #60D5F7;
+  --ds-pink: #F8A8C9;
+
+  --ds-background: var(--ds-cream);
+  --ds-foreground: var(--ds-charcoal);
+  --ds-surface: #FFFFFF;
+  --ds-primary: var(--ds-purple);
+  --ds-secondary: var(--ds-lavender);
+  --ds-border: #E8E4ED;
+
+  --ds-success: #72B89A;
+  --ds-warning: #F2C879;
+  --ds-danger: #E98585;
+
+  --ds-font-display: "Fredoka", sans-serif;
+  --ds-font-body: "Inter", sans-serif;
+  --ds-font-code: "JetBrains Mono", monospace;
+
+  --ds-radius-sm: 8px;
+  --ds-radius-md: 14px;
+  --ds-radius-lg: 22px;
+  --ds-radius-xl: 28px;
+  --ds-radius-full: 9999px;
+
+  --ds-shadow-sm: 0 2px 8px rgba(47,43,58,.05);
+  --ds-shadow-md: 0 4px 16px rgba(47,43,58,.08);
+  --ds-shadow-lg: 0 12px 32px rgba(47,43,58,.12);
+
+  --ds-transition: 150ms ease;
+}
+
+@theme inline {
+  --color-cream: var(--ds-cream);
+  --color-charcoal: var(--ds-charcoal);
+  --color-lavender: var(--ds-lavender);
+  --color-purple: var(--ds-purple);
+  --color-blue: var(--ds-blue);
+  --color-pink: var(--ds-pink);
+
+  --color-background: var(--ds-background);
+  --color-foreground: var(--ds-foreground);
+  --color-surface: var(--ds-surface);
+  --color-primary: var(--ds-primary);
+  --color-secondary: var(--ds-secondary);
+  --color-border: var(--ds-border);
+
+  --font-display: var(--ds-font-display);
+  --font-sans: var(--ds-font-body);
+  --font-mono: var(--ds-font-code);
+
+  --radius-sm: var(--ds-radius-sm);
+  --radius-md: var(--ds-radius-md);
+  --radius-lg: var(--ds-radius-lg);
+  --radius-xl: var(--ds-radius-xl);
+
+  --shadow-sm: var(--ds-shadow-sm);
+  --shadow-md: var(--ds-shadow-md);
+  --shadow-lg: var(--ds-shadow-lg);
+}
+
+body {
+  background: var(--ds-background);
+  color: var(--ds-foreground);
+  font-family: var(--ds-font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--ds-font-display);
+}
+
+code, pre {
+  font-family: var(--ds-font-code);
+}
+
+button {
+  transition: all var(--ds-transition);
+}
